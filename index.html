@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Andrew Tate Online Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Andrew Tate Online Shop</h1>
+</header>
+
+<!-- SHOP PAGE -->
+<div id="shop">
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="">
+            <h3>Sneakers</h3>
+            <p>₱1499</p>
+            <button onclick="buy('Sneakers',1499)">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRJ-HJBJR34WXO0mP3zt-8Ed6XV5ivtLgWXV-yQkjftIIyAf8HnrNMlrMKubPAd-Pd7X5SoNjSuQ8aPRcfuqKbllgcQlCx2mXN0COc7Opg9gxrlT_3W9gqakA&usqp=CAc" alt="">
+            <h3>Hoodie</h3>
+            <p>₱899</p>
+            <button onclick="buy('Hoodie',899)">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="">
+            <h3>Sports Watch</h3>
+            <p>₱2299</p>
+            <button onclick="buy('Sports Watch',2299)">Buy Now</button>
+        </div>
+
+    </div>
+
+    <form id="form">
+        <h2>Customer Info</h2>
+
+        <input id="name" placeholder="Full Name" required>
+        <input id="email" placeholder="Email" required>
+        <input id="phone" placeholder="Phone" required>
+        <input id="address" placeholder="Address" required>
+
+        <select id="payment">
+            <option>Cash on Delivery</option>
+            <option>GCash</option>
+        </select>
+
+        <button type="button" onclick="checkout()">Checkout</button>
+    </form>
+
+</div>
+
+<!-- CHECKOUT PAGE -->
+<div id="checkout">
+    <h2>Checkout Summary</h2>
+
+    <p id="product"></p>
+    <p id="price"></p>
+    <p id="cust"></p>
+
+    <button onclick="finish()">Confirm Order</button>
+</div>
+
+<footer>
+    Andrew Tate Online Shop © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
